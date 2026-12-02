@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "python",
+      "args": ["nexaitrace_mcp.py", "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "/data"],
+      "env": {
+        "NEXAITRACE_ENDPOINT": "http://localhost:8000",
+        "NEXAITRACE_KEY": "nxt_...",
+        "NEXAITRACE_SERVICE": "files-mcp"
+      }
+    }
+  }
+}

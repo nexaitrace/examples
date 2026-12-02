@@ -1,0 +1,26 @@
+# Versions these examples were checked with. Python 3.10+. CrewAI needs its own environment: requirements-crewai.txt
+opentelemetry-sdk==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.45.2
+protobuf==5.29.6
+googleapis-common-protos==1.70.0
+httpx==0.28.1
+openai==3.57.0
+# LangChain / LangGraph + OpenLLMetry
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-openai==1.8.5
+langgraph==1.2.24
+opentelemetry-instrumentation-langchain==0.63.1
+# OpenAI Agents SDK + OpenInference
+openai-agents==0.25.0
+openinference-instrumentation-openai-agents==2.8.5
+# Pydantic AI (built-in OpenTelemetry)
+pydantic-ai-slim[openai]==2.71.0
+# LlamaIndex + OpenInference
+llama-index-core==0.14.26
+llama-index-llms-openai==0.9.0
+openinference-instrumentation-llama-index==4.7.9
+# Anthropic SDK (built-in OpenTelemetry)
+anthropic==2.11.0
+# Semantic Kernel (built-in GenAI telemetry)
+semantic-kernel==1.47.0
